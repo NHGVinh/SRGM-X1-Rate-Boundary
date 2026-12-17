@@ -1,0 +1,20 @@
+1000 histories to run, 2 workers
+999 histories to run, 2 workers
+20/999 done, elapsed 2125 s
+40/999 done, elapsed 4425 s
+60/999 done, elapsed 5286 s
+80/999 done, elapsed 6880 s
+100/999 done, elapsed 9467 s
+120/999 done, elapsed 10937 s
+140/999 done, elapsed 13249 s
+160/999 done, elapsed 15073 s
+180/999 done, elapsed 16578 s
+200/999 done, elapsed 17991 s
+220/999 done, elapsed 20201 s
+240/999 done, elapsed 22610 s
+260/999 done, elapsed 24127 s
+280/999 done, elapsed 25125 s
+300/999 done, elapsed 27018 s
+320/999 done, elapsed 30096 s
+340/999 done, elapsed 32341 s
+360/999 done, elapsed 35244 s

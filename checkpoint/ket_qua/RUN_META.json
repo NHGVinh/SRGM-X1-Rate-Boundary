@@ -1,0 +1,8 @@
+{
+  "config_sha256": "272429b52ed41f6189703fda32bbdad64a8300020167ddbdad1d7c58617df024",
+  "python": "3.13.18",
+  "numpy": "2.3.5",
+  "machine": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "started": "2026-12-16T09:54:57+0000"
+}
