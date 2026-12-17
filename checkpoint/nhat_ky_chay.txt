@@ -18,3 +18,14 @@
 320/999 done, elapsed 30096 s
 340/999 done, elapsed 32341 s
 360/999 done, elapsed 35244 s
+622 histories to run, 2 workers
+20/622 done, elapsed 2970 s
+40/622 done, elapsed 3819 s
+60/622 done, elapsed 4579 s
+80/622 done, elapsed 4824 s
+100/622 done, elapsed 6233 s
+120/622 done, elapsed 6408 s
+140/622 done, elapsed 12598 s
+160/622 done, elapsed 19116 s
+180/622 done, elapsed 26258 s
+200/622 done, elapsed 32857 s
