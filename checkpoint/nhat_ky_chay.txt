@@ -29,3 +29,8 @@
 160/622 done, elapsed 19116 s
 180/622 done, elapsed 26258 s
 200/622 done, elapsed 32857 s
+413 histories to run, 2 workers
+20/413 done, elapsed 7530 s
+40/413 done, elapsed 14199 s
+60/413 done, elapsed 21477 s
+80/413 done, elapsed 28867 s

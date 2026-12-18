@@ -3,10 +3,10 @@
 ## 1. Tien do thuc nghiem
 
 - Tong so histories: 1000
-- Da hoan thanh: 587/1000 (58.7%)
+- Da hoan thanh: 686/1000 (68.6%)
 - rational_rate_boundary_100: 500/500 (100%)
-- rational_rate_boundary_500: 87/500 (17.4%)
-- Con lai: 413 histories
+- rational_rate_boundary_500: 186/500 (37.2%)
+- Con lai: 314 histories
 - Trang thai: Ket qua so bo, chua hoan thanh
 
 ## 2. Lich su thuc nghiem
@@ -16,7 +16,10 @@
 | Initial | - | 1 | 1 |
 | Session 01 | ~10h | 377 | 378 |
 | Session 02 | ~10h | 209 | 587 |
-| Session 03 | Dang chay | - | - |
+| Session 03 | ~10h | 99 | 686 |
+| Session 04 | Dang chay | - | - |
+
+Tong thoi gian chay chinh: ~30 gio.
 
 ## 3. Moi truong thuc nghiem
 
@@ -43,9 +46,9 @@
 - Kiem tra cai dat: PASS
 - Kiem tra SHA-256 tren Kaggle: PASS
 - Kiem tra SHA-256 sau khi tai ve: PASS
-- So file da kiem tra: 589
+- So file da kiem tra: 688
 - So file loi: 0
-- Bao toan 378 histories truoc do: PASS
+- Bao toan 587 histories truoc do: PASS
 - Khong thay doi ma nguon va cau hinh thuc nghiem goc.
 
 Ket qua se duoc cap nhat sau cac phien chay tiep theo.
