@@ -34,3 +34,22 @@
 40/413 done, elapsed 14199 s
 60/413 done, elapsed 21477 s
 80/413 done, elapsed 28867 s
+314 histories to run, 2 workers
+20/314 done, elapsed 5855 s
+40/314 done, elapsed 11677 s
+60/314 done, elapsed 17448 s
+80/314 done, elapsed 23167 s
+100/314 done, elapsed 29464 s
+120/314 done, elapsed 35857 s
+193 histories to run, 2 workers
+20/193 done, elapsed 5415 s
+40/193 done, elapsed 11413 s
+60/193 done, elapsed 17338 s
+80/193 done, elapsed 22196 s
+100/193 done, elapsed 27860 s
+120/193 done, elapsed 33046 s
+63 histories to run, 2 workers
+20/63 done, elapsed 5730 s
+40/63 done, elapsed 12038 s
+60/63 done, elapsed 17686 s
+63/63 done, elapsed 18865 s
